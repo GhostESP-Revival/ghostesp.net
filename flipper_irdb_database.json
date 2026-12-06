@@ -1,5 +1,15 @@
 [
   {
+    "filename": "Generic_8K_HDMI_DP_4Port_KVM.ir",
+    "device_type": "KVMs",
+    "brand": "Generic",
+    "model": "8K_HDMI_DP_4Port_KVM",
+    "series": "",
+    "path": "KVMs/Generic_8K_HDMI_DP_4Port_KVM.ir",
+    "captured via esphome remote_receiver": "NEC, address byte 0x80",
+    "additional_info": "generic 8k hdmi + 2x displayport kvm switch (3 monitors, 4 pcs, usb 3.0)., white-label oem unit resold under many interchangeable brand names, (seen as \"ailvlvng\", amazon asin b0fhhl5yj9, among others)., (reported as 0x7f80 = 0x80 with its inverse). numbered buttons 1-4 select, the active pc. power on and power off are discrete codes, not a toggle."
+  },
+  {
     "filename": "Honeywell_MN10CESS.ir",
     "device_type": "ACs",
     "brand": "Honeywell",
@@ -314,6 +324,17 @@
     "additional_info": "airmet ac by jeremyno"
   },
   {
+    "filename": "Mastercool_MCP59.ir",
+    "device_type": "ACs",
+    "brand": "Mastercool",
+    "model": "MCP59",
+    "series": "Mastercool_MCP59.ir",
+    "path": "ACs/Mastercool/Mastercool_MCP59.ir",
+    "compatible models": "MCP44, MCP44E, MCP59, WPL44NP (OEM remote part #72302)",
+    "protocol": "raw 38kHz, ~545us base period, 6-bit address 110110 + one-hot 6-bit command",
+    "additional_info": "mastercool / champion \"masterlink\" window evaporative cooler, power = whole unit toggle | fan = speed cycle (hi/med/lo) | pump = water pump toggle, verified on an mcp59; codes derived from the shared champion ir protocol"
+  },
+  {
     "filename": "Cortlitec_portable_ac.ir",
     "device_type": "ACs",
     "brand": "Cortlitec",
@@ -528,6 +549,24 @@
     "series": "Vornado.ir",
     "path": "ACs/Vornado/Vornado.ir",
     "additional_info": "vornado ac"
+  },
+  {
+    "filename": "Ocean Breeze OBZ-08CR.ir",
+    "device_type": "ACs",
+    "brand": "Ocean Breeze OBZ-08CR",
+    "model": "",
+    "series": "Ocean Breeze OBZ-08CR.ir",
+    "path": "ACs/Ocean Breeze/Ocean Breeze OBZ-08CR.ir",
+    "additional_info": "ocean breeze obz-08cr"
+  },
+  {
+    "filename": "Ocean Breeze OBZ-06CR.ir",
+    "device_type": "ACs",
+    "brand": "Ocean Breeze OBZ-06CR",
+    "model": "",
+    "series": "Ocean Breeze OBZ-06CR.ir",
+    "path": "ACs/Ocean Breeze/Ocean Breeze OBZ-06CR.ir",
+    "additional_info": "ocean breeze obz-06cr"
   },
   {
     "filename": "Daikin_FTXS25KVMA.ir",
@@ -746,6 +785,17 @@
     "additional_info": "argo ac"
   },
   {
+    "filename": "Hantech_A018-12KR2A.ir",
+    "device_type": "ACs",
+    "brand": "Hantech",
+    "model": "A018-12KR2A",
+    "series": "Hantech_A018-12KR2A.ir",
+    "path": "ACs/Hantech/Hantech_A018-12KR2A.ir",
+    "contains": "On alias, Off, Cool 16-25C Fan 1-3, Dry, Fan only 1-3.",
+    "not included": "Night/Sleep, Timer, C/F toggle.",
+    "additional_info": "hantech/jhs a018-12kr2a mobile air conditioner, also sold/rebranded as hantech a018-12kr2/a family devices."
+  },
+  {
     "filename": "Botti_BL-168DLR.ir",
     "device_type": "ACs",
     "brand": "Botti",
@@ -780,6 +830,16 @@
     "series": "Ballu_R05-BGE.ir",
     "path": "ACs/Ballu/Ballu_R05-BGE.ir",
     "ballu bcfb/bca/bfe/bfc/bda. remote type": "R05/BGE. Fan speed - auto."
+  },
+  {
+    "filename": "Tornado_AC_Gree.ir",
+    "device_type": "ACs",
+    "brand": "Tornado",
+    "model": "AC_Gree",
+    "series": "Tornado_AC_Gree.ir",
+    "path": "ACs/Tornado/Tornado_AC_Gree.ir",
+    "tested 2026-09-29 against the unit": "power, all Cool 16-30C and Heat 16-30C",
+    "additional_info": "tornado ac (israel) - full 43-button remote, unit speaks the gree ir protocol (tornado is a gree rebrand/oem)., every button sends a complete ac state frame, like the original remote., presets, dry/fan/auto @24c, fan speeds, swing and vane positions all verified."
   },
   {
     "filename": "Midea_MP12SVKBA3RCM.ir",
@@ -886,6 +946,15 @@
     "additional_info": "delonghi pinguino pacel92silent ac, https://www.delonghi.com/en/pacel92silent-pinguino-portable-air-conditioner/p/pacel92silent"
   },
   {
+    "filename": "Pinguino_PAC_EX398VUVC.ir",
+    "device_type": "ACs",
+    "brand": "Pinguino",
+    "model": "PAC_EX398VUVC",
+    "series": "Pinguino_PAC_EX398VUVC.ir",
+    "path": "ACs/DeLonghi/Pinguino_PAC_EX398VUVC.ir",
+    "additional_info": "delonghi pinguino arctic whisper extreme pac ex398vuvc portable ac, https://www.delonghi.com/en-us/p/portable-air-conditioners-arctic-whisper-extreme-pac-ex398vuvc-700-sq-ft-portable-air-conditioner-with-uv-c-technology-and-eco-real-feel/pacex398vuvc-6alwh.html"
+  },
+  {
     "filename": "Pinguino_EL290HLWKC.ir",
     "device_type": "ACs",
     "brand": "Pinguino",
@@ -947,6 +1016,17 @@
     "series": "Tosot_T24H-ILF.ir",
     "path": "ACs/Tosot/Tosot_T24H-ILF.ir",
     "additional_info": "tosot t24h-ilf/i/t24h-ilu/o"
+  },
+  {
+    "filename": "Lloyd_GLS12I3FWSBV.ir",
+    "device_type": "ACs",
+    "brand": "Lloyd",
+    "model": "GLS12I3FWSBV",
+    "series": "Lloyd_GLS12I3FWSBV.ir",
+    "path": "ACs/Lloyd/Lloyd_GLS12I3FWSBV.ir",
+    "carrier frequency": "38kHz | Modulation: Pulse Distance (1050us mark, 550us / 2550us space)",
+    "total buttons": "49",
+    "additional_info": "havells lloyd inverter ac (model gls12i3fwsbv / 2022 1-ton 3-star inverter), reverse-engineered from android apk com.kksmartapps.lloydacremote"
   },
   {
     "filename": "Admiral_AC.ir",
@@ -1019,6 +1099,26 @@
     "series": "Fujitsu_AC.ir",
     "path": "ACs/Fujitsu/Fujitsu_AC.ir",
     "additional_info": "fujitsu ac"
+  },
+  {
+    "filename": "Thor_4_in_1_WiFi.ir",
+    "device_type": "ACs",
+    "brand": "Thor",
+    "model": "4_in_1_WiFi",
+    "series": "Thor_4_in_1_WiFi.ir",
+    "path": "ACs/Thorben/Thor_4_in_1_WiFi.ir",
+    "additional_info": "thorben ac 4-in-1 wifi"
+  },
+  {
+    "filename": "Remko_SKM260_Eco.ir",
+    "device_type": "ACs",
+    "brand": "Remko",
+    "model": "SKM260_Eco",
+    "series": "Remko_SKM260_Eco.ir",
+    "path": "ACs/Remko/Remko_SKM260_Eco.ir",
+    "original ir remote": "REMKO art. 1123214 (fits SKM 250 / 260 / 330 Eco)",
+    "protocol": "NEC, address 0x20. One discrete command per button.",
+    "additional_info": "remko skm 260 eco - mobile room air conditioner (2.6 kw, r290), remko gmbh & co. kg, im seelenkamp 12-18, 32791 lage, germany, https://www.remko.de/, this unit does not use state frames - every button is a toggle or a, step, so cool_hi / cool_lo / heat_hi / heat_lo cannot be expressed as, single codes. the unit is cool/dry/fan only and has no heating mode., \"off\" is the power toggle (also switches the unit on)., found by matching the flipper universal ac list (the hit is filed there, under \"maytag m6x06f2a\"), then sweeping nec address 0x20, commands, 0x00-0xff, against a real skm 260 eco. verified working., cycles cool / dry / fan, temperature up, or timer up when timer is active, temperature down, or timer down when timer is active, timer on/off, cycles fan speed high / medium / low"
   },
   {
     "filename": "Remko_RKL.ir",
@@ -1121,6 +1221,18 @@
     "additional_info": "koldfront_wac12001"
   },
   {
+    "filename": "Hisense_DG11R1-01.ir",
+    "device_type": "ACs",
+    "brand": "Hisense",
+    "model": "DG11R1-01",
+    "series": "Hisense_DG11R1-01.ir",
+    "path": "ACs/Hisense/Hisense_DG11R1-01.ir",
+    "indoor unit": "Hisense TG25VE0AG (AST-09UW4RVETG00A)",
+    "protocol": "KELON168 (168-bit frame, 21 bytes, 3 sections)",
+    "swing_vertical, swing_horizontal and display are toggles": "the frame is the same for on and off.",
+    "additional_info": "hisense dg11r1-01 air conditioner / heat pump remote, captured with a flipper zero (firmware 1.5.1), raw timings as received., every signal is a full state frame. it sets mode, temperature and fan together., temp_heat_* signals are heat mode, fan auto. mode_* signals keep the remote's per-mode temperature., off is the power-off frame (repo naming scheme for acs)."
+  },
+  {
     "filename": "Hisense_DG11J1-99_fahrenheit.ir",
     "device_type": "ACs",
     "brand": "Hisense",
@@ -1155,6 +1267,16 @@
     "series": "Hisense_DG11J1-99_celsius.ir",
     "path": "ACs/Hisense/Hisense_DG11J1-99_celsius.ir",
     "additional_info": "hisense ac dg11j1-99 celsius"
+  },
+  {
+    "filename": "Igenix_IG9901.ir",
+    "device_type": "ACs",
+    "brand": "Igenix",
+    "model": "IG9901WIFI",
+    "series": "Igenix_IG9901.ir",
+    "path": "ACs/Igenix/Igenix_IG9901.ir",
+    "protocol": "NEC, address 0x00",
+    "additional_info": "igenix portable air conditioner remote, remote uses independent button commands rather than full-state hvac frames., temp_up and temp_dn are relative increment/decrement commands."
   },
   {
     "filename": "Royal_Clima_RC-TWN55HN.ir",
@@ -1212,6 +1334,17 @@
     "additional_info": "electra smart (non wifi version), on and off are different signals, those are the only buttons that can replayed, taken from this remote:, https://www.electra-air.co.il/product/%d7%a9%d7%9c%d7%98-%d7%a8%d7%97%d7%95%d7%a7/"
   },
   {
+    "filename": "Xoro_hrt_7620_full_remote.ir",
+    "device_type": "DVB-T",
+    "brand": "1Xoro",
+    "model": "hrt_7620_full_remote",
+    "series": "",
+    "path": "DVB-T/Xoro_hrt_7620_full_remote.ir",
+    "device model": "hrt_7620_full_remote",
+    "device type": "TV",
+    "contributor": "Cherniavskyi Pavlo"
+  },
+  {
     "filename": "DigiVox_MiniII.ir",
     "device_type": "DVB-T",
     "brand": "DigiVox",
@@ -1219,6 +1352,17 @@
     "series": "DigiVox_MiniII.ir",
     "path": "DVB-T/MSI/DigiVox_MiniII.ir",
     "additional_info": "dvb-t msi digivox mini ii"
+  },
+  {
+    "filename": "Xoro_hrt_7620_full_remote.ir",
+    "device_type": "DVB-T",
+    "brand": "1Xoro",
+    "model": "hrt_7620_full_remote",
+    "series": "Xoro_hrt_7620_full_remote.ir",
+    "path": "DVB-T/XORO/Xoro_hrt_7620_full_remote.ir",
+    "device model": "hrt_7620_full_remote",
+    "device type": "TV",
+    "contributor": "Cherniavskyi Pavlo"
   },
   {
     "filename": "MediaZapperHD.ir",
@@ -1335,13 +1479,13 @@
     "additional_info": "camera kodak easyshare max z990"
   },
   {
-    "filename": "Eakins_48MP.ir",
+    "filename": "Eakins_Microscope_Camera.ir",
     "device_type": "Cameras",
     "brand": "Eakins",
-    "model": "48MP",
-    "series": "Eakins_48MP.ir",
-    "path": "Cameras/Eakins/Eakins_48MP.ir",
-    "additional_info": "eakins 48mp fullhd microscope camera"
+    "model": "Microscope_Camera",
+    "series": "Eakins_Microscope_Camera.ir",
+    "path": "Cameras/Eakins/Eakins_Microscope_Camera.ir",
+    "additional_info": "compatible with the following devices:, - eakins 48mp fullhd microscope camera, - eakins 4k sony imx415 microscope camera"
   },
   {
     "filename": "Logitech_ConferenceCam_Connect.ir",
@@ -1409,6 +1553,15 @@
     "additional_info": "nikon camera"
   },
   {
+    "filename": "Bitfunx_GC_to_HDMI.ir",
+    "device_type": "Consoles",
+    "brand": "Bitfunx",
+    "model": "GC_to_HDMI",
+    "series": "GameCube",
+    "path": "Consoles/Nintendo/GameCube/Bitfunx_GC_to_HDMI.ir",
+    "additional_info": "bitfunx gamecube to hdmi adapter remote"
+  },
+  {
     "filename": "Pokemon_Silver_Mystery_Gift.ir",
     "device_type": "Consoles",
     "brand": "Pokemon",
@@ -1470,6 +1623,15 @@
     "series": "PlayStation_2.ir",
     "path": "Consoles/PlayStation/PlayStation_2.ir",
     "additional_info": "playstation 2 multimedia remote, works directly with ps2 slim (certain fat models need ir adapter)"
+  },
+  {
+    "filename": "RC-1313.ir",
+    "device_type": "Audio_and_Video_Receivers",
+    "brand": "RC-1313",
+    "model": "",
+    "series": "RC-1313.ir",
+    "path": "Audio_and_Video_Receivers/TEAC/RC-1313.ir",
+    "additional_info": "teac rc-1313 (tested with ai-301da amplifier)"
   },
   {
     "filename": "Yamaha_RAV203_V473170_US.ir",
@@ -1840,6 +2002,16 @@
     "additional_info": "pioneer vsx-d1-s av receiver"
   },
   {
+    "filename": "Pioneer_DC-Z72.ir",
+    "device_type": "Audio_and_Video_Receivers",
+    "brand": "Pioneer",
+    "model": "DC-Z72",
+    "series": "Pioneer_DC-Z72.ir",
+    "path": "Audio_and_Video_Receivers/Pioneer/Pioneer_DC-Z72.ir",
+    "remote": "Pioneer CU-DC014 (AXD1088)",
+    "additional_info": "pioneer dc-z72 midi system amplifier (amplifier / cassette / eq unit, ~1990), captured from the original remote with a tsop4838 + esphome remote_receiver,, verified by sending from esphome (pioneer protocol, 40 khz carrier)., power is a toggle (on/standby)."
+  },
+  {
     "filename": "Pioneer_RC-974R.ir",
     "device_type": "Audio_and_Video_Receivers",
     "brand": "Pioneer",
@@ -1890,6 +2062,15 @@
     "device type": "Audio & Video Receivers",
     "link": "https://fosiaudio.com/pages/zh3-dac-amp",
     "additional_info": "remote for the zh3"
+  },
+  {
+    "filename": "Rega_IO.ir",
+    "device_type": "Audio_and_Video_Receivers",
+    "brand": "Rega",
+    "model": "IO",
+    "series": "Rega_IO.ir",
+    "path": "Audio_and_Video_Receivers/Rega/Rega_IO.ir",
+    "additional_info": "input switching lives at rc5 system address 0x13 (\"preamp 2\"), not 0x10., the amp ignores a frame whose toggle bit matches the last frame it decoded,, so each keypress must flip the toggle (flipper does this natively per press)."
   },
   {
     "filename": "Elac_EA101EQ-G.ir",
@@ -1944,6 +2125,25 @@
     "series": "AIWA_XR-EM300.ir",
     "path": "Audio_and_Video_Receivers/Aiwa/AIWA_XR-EM300.ir",
     "additional_info": "aiwa xr-em300 audio"
+  },
+  {
+    "filename": "Denon_DRA_395.ir",
+    "device_type": "Audio_and_Video_Receivers",
+    "brand": "Denon",
+    "model": "DRA_395",
+    "series": "Denon_DRA_395.ir",
+    "path": "Audio_and_Video_Receivers/Denon/Denon_DRA_395.ir",
+    "note on denon_dra_365r.ir in this folder": "its \"A B channels\" button is NOT speaker A/B. It",
+    "additional_info": "denon dra-395 stereo receiver, denon protocol (the sharp-derived 15-bit format), device 12 -- the generic denon *stereo, receiver* code set (irdb codes/denon/receiver/12,-1.csv). decoders report this as denon., denon's classic avr sets sit on device 8 and newer avrs use 48-bit denon-k, so avr codes do, not work on this model., generated from that published table and confirmed on the actual unit 2026-08-21 with a, global cache itach ip2ir, watching the front panel one command at a time. nothing here was, learned/captured from a remote -- all signals were generated, then verified by transmitting., power_on, speaker_a and speaker_b had no published captures of the device-12 versions that i, could find (checked lirc's denon remotes, this repo, and remotecentral -- whose denon speaker, discretes are the newer denon-k avr codes, a different protocol). all three verified working., power_off, vol_up, vol_dn, mute and input_vaux confirmed on the unit as well; vol_dn was sent, ten times at 0.5 s spacing and all ten landed. the remaining input_* come from the same table, and are untested here., decodes to device 4, function 83 -- irdb lists that as deck select a/b -- and sits with that, remote's ff/rr/record/play transport buttons. the dra-365r has no built-in cassette deck;, those drive a companion denon deck. speaker_a / speaker_b below are the receiver's real, speaker-output toggles on device 12., both speaker outputs off makes the front panel read \"h/p only\", which is a handy, way to verify these without any audio playing."
+  },
+  {
+    "filename": "Denon_PMA-510AE.ir",
+    "device_type": "Audio_and_Video_Receivers",
+    "brand": "Denon",
+    "model": "PMA-510AE",
+    "series": "Denon_PMA-510AE.ir",
+    "path": "Audio_and_Video_Receivers/Denon/Denon_PMA-510AE.ir",
+    "additional_info": "denon pma-510ae integrated amplifier"
   },
   {
     "filename": "Denon_DRA_365R.ir",
@@ -2053,6 +2253,15 @@
     "series": "Sony_MHC_GSX75.ir",
     "path": "Audio_and_Video_Receivers/Sony/Sony_MHC_GSX75.ir",
     "additional_info": "sony rm-sx100w remote for hcd-gsx75 model"
+  },
+  {
+    "filename": "Sony_STR-DN1080.ir",
+    "device_type": "Audio_and_Video_Receivers",
+    "brand": "Sony",
+    "model": "STR-DN1080",
+    "series": "Sony_STR-DN1080.ir",
+    "path": "Audio_and_Video_Receivers/Sony/Sony_STR-DN1080.ir",
+    "additional_info": "sony str-dn1080 audio receiver"
   },
   {
     "filename": "Sony_RMT-AA320U_AV.ir",
@@ -2499,6 +2708,16 @@
     "additional_info": "benq w2000w projector (should also work for the w2000)"
   },
   {
+    "filename": "Gaimoo_GM300.ir",
+    "device_type": "Projectors",
+    "brand": "Gaimoo",
+    "model": "GM300",
+    "series": "Gaimoo_GM300.ir",
+    "path": "Projectors/Gaimoo/Gaimoo_GM300.ir",
+    "power held for ~1.5 s": "turns the projector off without the confirmation dialog (NEC 0x00/0x14 + repeat frames)",
+    "additional_info": "gaimoo gm300 projector (android tv based mini projector), original ir remote. captured with a broadlink rm4 pro and decoded to nec (all checksums valid)., power toggles on/standby; a short press while on shows a confirmation dialog., screen_mirror opens the transcreen app. mouse toggles the remote's mouse mode."
+  },
+  {
     "filename": "Dell_projector.ir",
     "device_type": "Projectors",
     "brand": "Dell",
@@ -2527,6 +2746,16 @@
     "additional_info": "gateway 210 projector"
   },
   {
+    "filename": "Putrims_S28.ir",
+    "device_type": "Projectors",
+    "brand": "Putrims",
+    "model": "S28",
+    "series": "Putrims_S28.ir",
+    "path": "Projectors/Putrims/Putrims_S28.ir",
+    "oem": "Yaber Technologies Co., Ltd (per Declaration of Conformity in manual)",
+    "additional_info": "putrims s28 mini projector, necext, address 0x6b86 - identical code set to groview / toptro remotes, https://www.amazon.com/dp/b0d95q4kkh, 15 physical buttons; wifi (0x1f) and play_pause (0x09) are live but keyless."
+  },
+  {
     "filename": "Eiki_Projector.ir",
     "device_type": "Projectors",
     "brand": "Eiki",
@@ -2553,6 +2782,15 @@
     "series": "Yoton Y3.ir",
     "path": "Projectors/Yoton/Yoton Y3.ir",
     "additional_info": "yoton y3 mini led projector"
+  },
+  {
+    "filename": "AuKing_Mini.ir",
+    "device_type": "Projectors",
+    "brand": "AuKing",
+    "model": "Mini",
+    "series": "AuKing_Mini.ir",
+    "path": "Projectors/AuKing/AuKing_Mini.ir",
+    "additional_info": "auking mini projector, captured 2026-05-04 by christopher johnson (anigeek) via esphome remote_receiver, on esp32_ir_tr_wifi_v1.1 board with vs838 receiver., all 13 buttons captured; protocol nec, single device address 0xfe."
   },
   {
     "filename": "Artlii_YG300.ir",
@@ -2608,6 +2846,25 @@
     "series": "ViewSonic_Projector_PA503W-2.ir",
     "path": "Projectors/ViewSonic/ViewSonic_Projector_PA503W-2.ir",
     "additional_info": "viewsonic projector pa503w-2"
+  },
+  {
+    "filename": "Yaber_Y23.ir",
+    "device_type": "Projectors",
+    "brand": "Yaber",
+    "model": "Y23",
+    "series": "Yaber_Y23.ir",
+    "path": "Projectors/Yaber/Yaber_Y23.ir",
+    "carrier is assumed 38 khz": "the capture chain filtered the carrier out,",
+    "additional_info": "yaber y23 projector, captured from the original remote (ir photodiode into a sound card at, 192 khz) and decoded to necext; all 15 buttons verified on the hardware., so it was not measured directly."
+  },
+  {
+    "filename": "Yaber_L2S.ir",
+    "device_type": "Projectors",
+    "brand": "Yaber",
+    "model": "L2S",
+    "series": "Yaber_L2S.ir",
+    "path": "Projectors/Yaber/Yaber_L2S.ir",
+    "additional_info": "yaber l2s projector - owner-tested with flipper zero momentum and xremote, all 11 commands confirmed working on an l2s; other models unverified, nec protocol, address 02 00 00 00, ok=0x15; ok_alt=0x16 (both tested as enter/submit)."
   },
   {
     "filename": "Optoma_IAR_Projector.ir",
@@ -3366,6 +3623,15 @@
     "additional_info": "onn. 4k pro google tv"
   },
   {
+    "filename": "TV89_Stick.ir",
+    "device_type": "Streaming_Devices",
+    "brand": "TV89",
+    "model": "Stick",
+    "series": "TV89_Stick.ir",
+    "path": "Streaming_Devices/TV89/TV89_Stick.ir",
+    "additional_info": "remote for tv89 stick - nec protocol (address 0x01)"
+  },
+  {
     "filename": "Formuler_Z8.ir",
     "device_type": "Streaming_Devices",
     "brand": "Formuler",
@@ -4033,6 +4299,15 @@
     "additional_info": "artika europa 21 in chrome led lighting, model #cl-err-hd2"
   },
   {
+    "filename": "ge_led_plus.ir",
+    "device_type": "LED_Lighting",
+    "brand": "ge",
+    "model": "led_plus",
+    "series": "ge_led_plus.ir",
+    "path": "LED_Lighting/GE/ge_led_plus.ir",
+    "additional_info": "ge led+ light bulbs (https://shop.gelighting.com/products/ge-led-color-led-light-bulbs)"
+  },
+  {
     "filename": "EAMBRITE_100LT_Fairy_Lights.ir",
     "device_type": "LED_Lighting",
     "brand": "EAMBRITE",
@@ -4067,6 +4342,15 @@
     "series": "American_Lighting_LED.ir",
     "path": "LED_Lighting/American_Lighting/American_Lighting_LED.ir",
     "additional_info": "america lighting leds"
+  },
+  {
+    "filename": "SIBRILLE_Desk_Lamp.ir",
+    "device_type": "LED_Lighting",
+    "brand": "SIBRILLE",
+    "model": "Desk_Lamp",
+    "series": "SIBRILLE_Desk_Lamp.ir",
+    "path": "LED_Lighting/SIBRILLE/SIBRILLE_Desk_Lamp.ir",
+    "additional_info": "sibrille double head led desk lamp (nec 0x22dd)"
   },
   {
     "filename": "Osram_24_Button_LED.ir",
@@ -4235,6 +4519,16 @@
     "additional_info": "oremi sunset lamp"
   },
   {
+    "filename": "Fevislight_G18.ir",
+    "device_type": "LED_Lighting",
+    "brand": "Fevislight",
+    "model": "G18",
+    "series": "Fevislight_G18.ir",
+    "path": "LED_Lighting/Fevislight/Fevislight_G18.ir",
+    "product": "https://amazon.co.jp/dp/B0H1WQLYV8",
+    "additional_info": "fevislight g18 clip-on / reading light, three white-light color modes, dimmable, 15/30/60/120-minute timer"
+  },
+  {
     "filename": "Power_Lighting_Meteor_VI.ir",
     "device_type": "LED_Lighting",
     "brand": "Power",
@@ -4253,6 +4547,16 @@
     "additional_info": "nexillumi led lights"
   },
   {
+    "filename": "Matchless_MCC-4AA_Candle.ir",
+    "device_type": "LED_Lighting",
+    "brand": "Matchless",
+    "model": "MCC-4AA_Candle",
+    "series": "Matchless_MCC-4AA_Candle.ir",
+    "path": "LED_Lighting/Matchless/Matchless_MCC-4AA_Candle.ir",
+    "tested": "power, flicker and brightness. Timer buttons untested, so not included.",
+    "additional_info": "matchless candle co. flameless candle (4x aa, model code mcc-4aa), sold at crate & barrel. uses the same nec codes as luminara candles."
+  },
+  {
     "filename": "Sooair_Puck_LED.ir",
     "device_type": "LED_Lighting",
     "brand": "Sooair",
@@ -4260,6 +4564,17 @@
     "series": "Sooair_Puck_LED.ir",
     "path": "LED_Lighting/Puck_Button/Sooair_Puck_LED.ir",
     "additional_info": "sooair rgb cabinet led lights, https://www.amazon.de/gp/product/b07vb2tcw8"
+  },
+  {
+    "filename": "CLOSUNT_Astronaut_Star_Projector.ir",
+    "device_type": "LED_Lighting",
+    "brand": "CLOSUNT",
+    "model": "Astronaut_Star_Projector",
+    "series": "CLOSUNT_Astronaut_Star_Projector.ir",
+    "path": "LED_Lighting/CLOSUNT/CLOSUNT_Astronaut_Star_Projector.ir",
+    "sleep timer - device indicator": "blue = 45 min, red = 90 min. Short press while on cycles 45/90. Short press while off starts the timer at 45 or the last selected length. Hold cancels timer.",
+    "short": "Cycle nebula colour (Or turn nebula back on). Hold : Nebula off.",
+    "additional_info": "closunt astronaut star projector (star + nebula projector), aka ic iclover astronaut star projector, aka sameto astronaut nebula projector, different codes from \"astronaut nebula projector light/hlkzine/hr-f2\", by pie, power toggle, nebula brightness up. does nothing when at max., nebula brightness down. does nothing when at min., nebula movement speed up. does nothing when at max., nebula movement speed down. does nothing when at min., stars toggle, star brightness up. does nothing when at max. only works when star blinking frequency is 0 (not blinking)., star brightness down. does nothing when at min. only works when star blinking frequency is 0 (not blinking)., star blinkinig level up. always-on > fast > medium > slow. stops at slow. like an old fan, 0 is steady, 1 is fast, 2 is medium, 3 is slow., star blinkinig level down. slow > medium > fast > always-on. stops at always-on.  like an old fan, 0 is steady, 1 is fast, 2 is medium, 3 is slow."
   },
   {
     "filename": "Feron_AL5000_Starlight.ir",
@@ -4370,6 +4685,58 @@
     "additional_info": "for tuffenough leds"
   },
   {
+    "filename": "IRIS_OHYAMA_CL-RN2_CH1.ir",
+    "device_type": "LED_Lighting",
+    "brand": "IRIS",
+    "model": "OHYAMA_CL-RN2_CH1",
+    "series": "IRIS_OHYAMA_CL-RN2_CH1.ir",
+    "path": "LED_Lighting/IRIS_OHYAMA/IRIS_OHYAMA_CL-RN2_CH1.ir",
+    "protocol": "Custom PWM, 38 kHz carrier, 33% duty cycle",
+    "frame": "40 bits (5 bytes): C0 [channel] [cmd1] [cmd2] [checksum]",
+    "byte 0": "0xC0 (fixed prefix)",
+    "byte 1": "0x81 = CH1, 0x80 = CH2",
+    "byte 2-3": "Command word",
+    "byte 4": "Checksum = byte2 ^ byte3 ^ byte1 ^ 0x9A",
+    "timing (us)": "Header 2000/1100 + 5550/1130, Bit1 1460/580, Bit0 440/580, Stop 440",
+    "ch1 | c0 81 40 00 5b | checksum": "valid | original: メモ点灯 / 常夜灯",
+    "ch1 | c0 81 20 00 3b | checksum": "valid | original: 全灯",
+    "ch1 | c0 81 80 00 9b | checksum": "valid | original: 消灯",
+    "ch1 | c0 81 02 00 19 | checksum": "valid | original: 明るい",
+    "ch1 | c0 81 04 00 1f | checksum": "valid | original: 白色",
+    "ch1 | c0 81 01 00 1a | checksum": "valid | original: 暗い",
+    "ch1 | c0 81 08 00 13 | checksum": "valid | original: 暖色",
+    "ch1 | c0 81 00 80 9b | checksum": "valid | original: メモ設定",
+    "ch1 | c0 81 10 00 0b | checksum": "valid | original: おやすみ",
+    "ch1 | c0 81 00 40 5b | checksum": "valid | original: ch1",
+    "additional_info": "iris ohyama cl-rn2 led ceiling light"
+  },
+  {
+    "filename": "IRIS_OHYAMA_CL-RN2_CH2.ir",
+    "device_type": "LED_Lighting",
+    "brand": "IRIS",
+    "model": "OHYAMA_CL-RN2_CH2",
+    "series": "IRIS_OHYAMA_CL-RN2_CH2.ir",
+    "path": "LED_Lighting/IRIS_OHYAMA/IRIS_OHYAMA_CL-RN2_CH2.ir",
+    "protocol": "Custom PWM, 38 kHz carrier, 33% duty cycle",
+    "frame": "40 bits (5 bytes): C0 [channel] [cmd1] [cmd2] [checksum]",
+    "byte 0": "0xC0 (fixed prefix)",
+    "byte 1": "0x81 = CH1, 0x80 = CH2",
+    "byte 2-3": "Command word",
+    "byte 4": "Checksum = byte2 ^ byte3 ^ byte1 ^ 0x9A",
+    "timing (us)": "Header 2000/1100 + 5550/1130, Bit1 1460/580, Bit0 440/580, Stop 440",
+    "ch2 | c0 80 40 00 5a | checksum": "valid | original: メモ点灯 / 常夜灯",
+    "ch2 | c0 80 20 00 3a | checksum": "valid | original: 全灯",
+    "ch2 | c0 80 80 00 9a | checksum": "valid | original: 消灯",
+    "ch2 | c0 80 02 00 18 | checksum": "valid | original: 明るい",
+    "ch2 | c0 80 04 00 1e | checksum": "valid | original: 白色",
+    "ch2 | c0 80 01 00 1b | checksum": "valid | original: 暗い",
+    "ch2 | c0 80 08 00 12 | checksum": "valid | original: 暖色",
+    "ch2 | c0 80 00 80 9a | checksum": "valid | original: メモ設定",
+    "ch2 | c0 80 10 00 0a | checksum": "valid | original: おやすみ",
+    "ch2 | c0 80 00 40 5a | checksum": "valid | original: ch2",
+    "additional_info": "iris ohyama cl-rn2 led ceiling light"
+  },
+  {
     "filename": "Tzumi_LED_Colorbar.ir",
     "device_type": "LED_Lighting",
     "brand": "Tzumi",
@@ -4473,6 +4840,15 @@
     "additional_info": "eglo led lights"
   },
   {
+    "filename": "Livarno_HG10508A.ir",
+    "device_type": "LED_Lighting",
+    "brand": "Livarno",
+    "model": "HG10508A",
+    "series": "Livarno_HG10508A.ir",
+    "path": "LED_Lighting/Livarno/Livarno_HG10508A.ir",
+    "additional_info": "livarno hg10508a - led colour-changing bulb (lidl / livarno home), ir remote, nec, address 00. codes are the common oem 24-key rgb set,, verified working on the physical livarno hg10508a bulb (all buttons)., physical remote has 20 keys; this is the full 24-code superset."
+  },
+  {
     "filename": "Dasinko_LED.ir",
     "device_type": "LED_Lighting",
     "brand": "Dasinko",
@@ -4480,6 +4856,17 @@
     "series": "Dasinko_LED.ir",
     "path": "LED_Lighting/Dasinko/Dasinko_LED.ir",
     "additional_info": "dasinko led light bulb"
+  },
+  {
+    "filename": "MELPO_BLFL-LFBA.ir",
+    "device_type": "LED_Lighting",
+    "brand": "MELPO",
+    "model": "BLFL-LFBA",
+    "series": "MELPO_BLFL-LFBA.ir",
+    "path": "LED_Lighting/MELPO/MELPO_BLFL-LFBA.ir",
+    "source and confidence": "https://github.com/wmichelin/melpo-f2-ir",
+    "license": "CC0-1.0",
+    "additional_info": "melpo blfl-lfba rgbw floodlight, 50 w, asin b08t5xr951, f2-family remote., reconstructed nec commands physically tested using a cardputer adv., original remote unavailable; not direct captures. flipper hardware untested., power and brightness verified. scene names matched to f2 manual and behavior., red/yellow/green/blue are fine wheel adjustments; repeat taps as needed., store_1 and store_2 recall editable colors, not fixed color buttons., diy_flash short-press effect tested; long-press programming untested."
   },
   {
     "filename": "AuraLED_ColorStrip.ir",
@@ -4518,6 +4905,16 @@
     "series": "Tripp_Lite_B005-HUA4.ir",
     "path": "KVM/Tripp_Lite/Tripp_Lite_B005-HUA4.ir",
     "additional_info": "tripp lite kvm b005-hua4"
+  },
+  {
+    "filename": "SUPERSONIC_SC-92P.ir",
+    "device_type": "SuperSonic",
+    "brand": "SUPERSONIC",
+    "model": "SC-92P",
+    "series": "",
+    "path": "SuperSonic/SUPERSONIC_SC-92P.ir",
+    "fcc id": "2ATFT-T800",
+    "additional_info": "supersonic sc-92p multimedia projector, equivalent device user manual:, https://m.media-amazon.com/images/i/a1r4s8ksh5l.pdf"
   },
   {
     "filename": "Generic_Floor_Fan.ir",
@@ -4596,6 +4993,15 @@
     "additional_info": "honeywell quietset whole room tower fan-black, hyf290b"
   },
   {
+    "filename": "Honeywell_Fan_HYF260BV2.ir",
+    "device_type": "Fans",
+    "brand": "Honeywell",
+    "model": "Fan_HYF260BV2",
+    "series": "Honeywell_Fan_HYF260BV2.ir",
+    "path": "Fans/Honeywell/Honeywell_Fan_HYF260BV2.ir",
+    "additional_info": "honeywell quietset hyf260bv2 tower fan"
+  },
+  {
     "filename": "Honeywell_HO-5500RE.ir",
     "device_type": "Fans",
     "brand": "Honeywell",
@@ -4639,6 +5045,15 @@
     "series": "OmniBreeze.ir",
     "path": "Fans/Costco/OmniBreeze.ir",
     "additional_info": "costco omnibreeze fan"
+  },
+  {
+    "filename": "ORION_OFS-S160R.ir",
+    "device_type": "Fans",
+    "brand": "ORION",
+    "model": "OFS-S160R",
+    "series": "ORION_OFS-S160R.ir",
+    "path": "Fans/Orion/ORION_OFS-S160R.ir",
+    "additional_info": "orion ofs-s160r fan"
   },
   {
     "filename": "Mistral_MTFYG07R.ir",
@@ -4704,6 +5119,18 @@
     "additional_info": "meaco meacofan 1056 p"
   },
   {
+    "filename": "Bush_FZ10-17KR.ir",
+    "device_type": "Fans",
+    "brand": "Bush",
+    "model": "FZ10-17KR",
+    "series": "Bush_FZ10-17KR.ir",
+    "path": "Fans/Bush/Bush_FZ10-17KR.ir",
+    "device model": "FZ10-17KR",
+    "device type": "Fan",
+    "description": "OEM/manufacturer: Midea Protocol: MIDEA24 Bits: 24 Minimum repeats: 1",
+    "contributor": "Lucian Duta"
+  },
+  {
     "filename": "CECOTEC_1010_EXTREMECONNECT.ir",
     "device_type": "Fans",
     "brand": "CECOTEC",
@@ -4711,6 +5138,15 @@
     "series": "CECOTEC_1010_EXTREMECONNECT.ir",
     "path": "Fans/Cecotec/CECOTEC_1010_EXTREMECONNECT.ir",
     "cecotec 1010 extremeconnect (asin": "B092J642D3)"
+  },
+  {
+    "filename": "Sonnenkoenig_PISA.ir",
+    "device_type": "Fans",
+    "brand": "Sonnenkoenig",
+    "model": "PISA",
+    "series": "Sonnenkoenig_PISA.ir",
+    "path": "Fans/Sonnenkoenig/Sonnenkoenig_PISA.ir",
+    "additional_info": "sonnenkönig pisa tower fan, https://www.sonnenkoenig.ch/de/produkte/klima/ventilatoren/s%c3%a4ulenventilator/alias/pisa.html"
   },
   {
     "filename": "Mitsubishi_R30J-HRV.ir",
@@ -4908,6 +5344,19 @@
     "additional_info": "quads qs303 (duo air) fan, https://quads.co.jp/product/duo-air/"
   },
   {
+    "filename": "Consul_C1F07ABANA.ir",
+    "device_type": "Fans",
+    "brand": "Consul",
+    "model": "C1F07ABANA",
+    "series": "Consul_C1F07ABANA.ir",
+    "path": "Fans/Consul/Consul_C1F07ABANA.ir",
+    "device model": "C1F07ABANA",
+    "device type": "Fan",
+    "contributor": "Samuel",
+    "necext wire bytes": "00 FC 87 78",
+    "additional_info": "consul c1f07abana cold-only evaporative cooler, all six functions verified on the appliance using an elksmart d552 usb ir blaster., original remote unavailable; these are not captures from its original handset., power is a toggle, not a discrete off command., derived from existing pulse captures and decoded nec extended command words., timing sources:, acs/klarstein/klarstein_skyscraper.ir, fans/siguro/siguro_fn_v750w.ir"
+  },
+  {
     "filename": "Ansio_Fan_30inch_Tower.ir",
     "device_type": "Fans",
     "brand": "Ansio",
@@ -5098,6 +5547,16 @@
     "additional_info": "vornado 184 tower fan, https://a.co/d/3xtrjk9"
   },
   {
+    "filename": "Vornado_143.ir",
+    "device_type": "Fans",
+    "brand": "Vornado",
+    "model": "143",
+    "series": "Vornado_143.ir",
+    "path": "Fans/Vornado/Vornado_143.ir",
+    "hex": "D88 (1101 1000 1000)",
+    "additional_info": "vornado model 143 fan, d81 = 1101 1000 0001, 1 = 1300 450, 0 = 420 1320, end = 1300 7600"
+  },
+  {
     "filename": "Vornado_279TR.ir",
     "device_type": "Fans",
     "brand": "Vornado",
@@ -5159,6 +5618,16 @@
     "series": "SilverCrest_Fan.ir",
     "path": "Fans/Silver_Crest/SilverCrest_Fan.ir",
     "additional_info": "silver crest fan"
+  },
+  {
+    "filename": "Stvd_45a1_tower_fan.ir",
+    "device_type": "Fans",
+    "brand": "Stvd",
+    "model": "45a1_tower_fan",
+    "series": "Stvd_45a1_tower_fan.ir",
+    "path": "Fans/Silver_Crest/Stvd_45a1_tower_fan.ir",
+    "remote is from hoyer handel gmbh, article number": "STVD45A1-15-WH_WEB",
+    "additional_info": "silvercrest stvd 45 a1 tower fan, https://www.testberichte.de/p/lidl-silvercrest-tests/stvd-45-a1-testbericht.html"
   },
   {
     "filename": "Big_Ass_Fans_Haiku.ir",
@@ -5402,6 +5871,15 @@
     "series": "Rowenta_Eole_Infinite.ir",
     "path": "Fans/Rowenta/Rowenta_Eole_Infinite.ir",
     "additional_info": "rowenta eole infinite fan"
+  },
+  {
+    "filename": "Rowenta_VU5650F0.ir",
+    "device_type": "Fans",
+    "brand": "Rowenta",
+    "model": "VU5650F0",
+    "series": "Rowenta_VU5650F0.ir",
+    "path": "Fans/Rowenta/Rowenta_VU5650F0.ir",
+    "additional_info": "rowenta turbo silence vu5650f0 fan"
   },
   {
     "filename": "Thomson_Fan_THEVL484K.ir",
@@ -5727,6 +6205,15 @@
     "additional_info": "tefal essential vf3910f0 fan"
   },
   {
+    "filename": "IVATION.ir",
+    "device_type": "Clocks",
+    "brand": "IVATION",
+    "model": "",
+    "series": "IVATION.ir",
+    "path": "Clocks/Ivation/IVATION.ir",
+    "additional_info": "ivation large wall clocks. https://www.ivationproducts.com/products/ivation-large-digital-clock-48-led-wall-clock-with-stopwatch-alarms-timer-temp-remote-red"
+  },
+  {
     "filename": "Xflyee_Wallclock_All_Models.ir",
     "device_type": "Clocks",
     "brand": "Xflyee",
@@ -5734,6 +6221,30 @@
     "series": "Xflyee_Wallclock_All_Models.ir",
     "path": "Clocks/Xflyee/Xflyee_Wallclock_All_Models.ir",
     "additional_info": "xflyee wallclock (all models)"
+  },
+  {
+    "filename": "CHKOSDA_CH3386_CH3387_CH3389.ir",
+    "device_type": "Clocks",
+    "brand": "CHKOSDA",
+    "model": "CH3386_CH3387_CH3389",
+    "series": "CHKOSDA_CH3386_CH3387_CH3389.ir",
+    "path": "Clocks/CHKOSDA/CHKOSDA_CH3386_CH3387_CH3389.ir",
+    "device model": "CH3386_CH3387_CH3389",
+    "remote model": "Unknown",
+    "device type": "Clock",
+    "link": "https://www.amazon.com/stores/CHKOSDA/page/56470522-5C71-4E4A-87C5-7E304B0577E7",
+    "contributor": "Nazhosh"
+  },
+  {
+    "filename": "Teac RC_1223.ir",
+    "device_type": "CD_Players",
+    "brand": "Teac",
+    "model": "1223",
+    "series": "Teac RC_1223.ir",
+    "path": "CD_Players/TEAC/Teac RC_1223.ir",
+    "device model": "RC_1223",
+    "device type": "CD Player",
+    "contributor": "KC"
   },
   {
     "filename": "YAMAHA_CDC600.ir",
@@ -5866,6 +6377,16 @@
     "additional_info": "philips cd_player 723"
   },
   {
+    "filename": "Pioneer_PD-F607_CU-PD091.ir",
+    "device_type": "CD_Players",
+    "brand": "Pioneer",
+    "model": "PD-F607_CU-PD091",
+    "series": "Pioneer_PD-F607_CU-PD091.ir",
+    "path": "CD_Players/Pioneer/Pioneer_PD-F607_CU-PD091.ir",
+    "based on remote": "CU-PD091",
+    "additional_info": "pioneer pd-f607 cd player"
+  },
+  {
     "filename": "Pioneer_CU_P0045.ir",
     "device_type": "CD_Players",
     "brand": "Pioneer",
@@ -5893,6 +6414,16 @@
     "additional_info": "fisher slim-1500 cd player"
   },
   {
+    "filename": "FiiO_DM15.ir",
+    "device_type": "CD_Players",
+    "brand": "FiiO",
+    "model": "DM15",
+    "series": "FiiO_DM15.ir",
+    "path": "CD_Players/FiiO/FiiO_DM15.ir",
+    "no power code": "the remote has none, and 0x17-0xFF were swept with the player on and off, no response.",
+    "additional_info": "fiio dm15 (r2r) cd player - original remote, captured with a flipper zero on 2026-09-03; every button replayed and verified on the player., necext, address 0xbdbe, 8-bit commands 0x00-0x16 with complement (flipper shows e.g. 0xfa05 for 0x05)., holding prev / next (and vol_up / vol_dn) sends nec repeat frames every ~100 ms:, the player then seeks inside the track (or ramps the volume)., mode behaves like play_pause on firmware mcu v1.48.02 (it has its own code, 0x0b; the remap is in the player)."
+  },
+  {
     "filename": "AIWA_NSXR71.ir",
     "device_type": "CD_Players",
     "brand": "AIWA",
@@ -5918,6 +6449,18 @@
     "series": "Winnes_KC809.ir",
     "path": "CD_Players/Winnes/Winnes_KC809.ir",
     "additional_info": "winnes kc-809 cd player"
+  },
+  {
+    "filename": "Sony CMT EX100_SCEX100.ir",
+    "device_type": "CD_Players",
+    "brand": "Sony",
+    "model": "SCEX100",
+    "series": "Sony CMT EX100_SCEX100.ir",
+    "path": "CD_Players/Sony/Sony CMT EX100_SCEX100.ir",
+    "device model": "CMT_EX100_SCEX100",
+    "device type": "CD Player",
+    "description": "This remote works with the Sony CMT EX100 micro hifi system and includes all remote buttons",
+    "contributor": "KC"
   },
   {
     "filename": "SONY_minidisk-deck.ir",
@@ -6112,6 +6655,15 @@
     "additional_info": "dyson ph04 air purifier"
   },
   {
+    "filename": "Dyson_HotCool_HP10.ir",
+    "device_type": "Air_Purifiers",
+    "brand": "Dyson",
+    "model": "HotCool_HP10",
+    "series": "Dyson_HotCool_HP10.ir",
+    "path": "Air_Purifiers/Dyson/Dyson_HotCool_HP10.ir",
+    "additional_info": "dyson hotcool hp10 air purifier"
+  },
+  {
     "filename": "Dyson_Purifier_Humidify+Cool_Autoreact_PH3A.ir",
     "device_type": "Air_Purifiers",
     "brand": "Dyson",
@@ -6251,6 +6803,20 @@
     "additional_info": "trueconf clevermic1011"
   },
   {
+    "filename": "NexiGo_Iris_N1000.ir",
+    "device_type": "Videoconferencing",
+    "brand": "NexiGo",
+    "model": "Iris_N1000",
+    "series": "NexiGo_Iris_N1000.ir",
+    "path": "Videoconferencing/NexiGo/NexiGo_Iris_N1000.ir",
+    "protocol": "NEC",
+    "address": "0x48",
+    "channel": "default / Channel 1",
+    "source mapping": "https://dev.to/raleighlittles/nexigo-iris-webcam-remote-communication-guide-on8",
+    "note": "Generated from published ir-keytable scancodes. Ran on real hardware.",
+    "additional_info": "nexigo iris 4k webcam (n1000) remote control"
+  },
+  {
     "filename": "Ligawo_HDMI_6518716.ir",
     "device_type": "Multimedia",
     "brand": "Ligawo",
@@ -6296,6 +6862,19 @@
     "path": "Multimedia/Ugreen/Ugreen_8k_hdmi_switch.ir",
     "captured by": "emptythevoid",
     "additional_info": "ugreen 8k hdmi switch, https://www.amazon.com/gp/product/b0865jjlhd/"
+  },
+  {
+    "filename": "Ugreen_CM332_HDMI_Switcher.ir",
+    "device_type": "Multimedia",
+    "brand": "Ugreen",
+    "model": "CM332_HDMI_Switcher",
+    "series": "Ugreen_CM332_HDMI_Switcher.ir",
+    "path": "Multimedia/Ugreen/Ugreen_CM332_HDMI_Switcher.ir",
+    "ugreen hdmi switcher 3-in-1-out (model": "CM332, P/N: 80125)",
+    "protocol": "NEC, single 8-bit address (0x02) with NEC-standard inverse.",
+    "coverage": "4 buttons (Input1, Input2, Input3, Next).",
+    "note": "an existing UGREEN HDMI switch entry exists in this repo at",
+    "additional_info": "captured 2026-05-07 by christopher johnson (anigeek) via esphome remote_receiver, on esp32_ir_tr_wifi_v1.1 board (ir-blaster-1) with vs838 receiver., the remote transmits 16-bit values in esphome (address=0xfd02, command=0xfa05/etc), but the lower byte is data + upper byte is its bit-inverse — i.e. canonical nec., multimedia/ugreen/ugreen_8k_hdmi_switch.ir with a different address (0x80), and different command bytes (0x02/0x04/0x06/0x08). that entry does not match, this cm332 unit. ugreen appears to rev both address and command across, production batches / chipsets, so this is a distinct device entry."
   },
   {
     "filename": "Evolution_4x1_HDMI_Switch.ir",
@@ -6374,6 +6953,24 @@
     "series": "RetroTINK_4K.ir",
     "path": "Converters/RetroTINK/RetroTINK_4K.ir",
     "additional_info": "retrotink 4k, https://consolemods.org/wiki/av:retrotink-4k#remote"
+  },
+  {
+    "filename": "RetroTINK_4K_CE.ir",
+    "device_type": "Converters",
+    "brand": "RetroTINK",
+    "model": "4K_CE",
+    "series": "RetroTINK_4K_CE.ir",
+    "path": "Converters/RetroTINK/RetroTINK_4K_CE.ir",
+    "additional_info": "retrotink 4k ce, https://consolemods.org/wiki/av:retrotink-4k#remote"
+  },
+  {
+    "filename": "RetroTINK_6X_CE.ir",
+    "device_type": "Converters",
+    "brand": "RetroTINK",
+    "model": "6X_CE",
+    "series": "RetroTINK_6X_CE.ir",
+    "path": "Converters/RetroTINK/RetroTINK_6X_CE.ir",
+    "additional_info": "retrotink 6x ce, https://consolemods.org/wiki/av:retrotink-4k#remote"
   },
   {
     "filename": "RetroTINK_5X_Prem.ir",
@@ -18621,6 +19218,15 @@
     "additional_info": "teufel cinibase soundbar"
   },
   {
+    "filename": "Teufel_Cinebar_11.ir",
+    "device_type": "SoundBars",
+    "brand": "Teufel",
+    "model": "Cinebar_11",
+    "series": "Teufel_Cinebar_11.ir",
+    "path": "SoundBars/Teufel/Teufel_Cinebar_11.ir",
+    "additional_info": "teufel cinebar 11 soundbar"
+  },
+  {
     "filename": "Vizio_SB362An-F6.ir",
     "device_type": "SoundBars",
     "brand": "Vizio",
@@ -18656,6 +19262,16 @@
     "series": "Vizio_V51-H6.ir",
     "path": "SoundBars/Vizio/Vizio_V51-H6.ir",
     "additional_info": "vizio v51-h6 soundbar"
+  },
+  {
+    "filename": "Vizio_SB4051-C0.ir",
+    "device_type": "SoundBars",
+    "brand": "Vizio",
+    "model": "SB4051-C0",
+    "series": "Vizio_SB4051-C0.ir",
+    "path": "SoundBars/Vizio/Vizio_SB4051-C0.ir",
+    "no single existing vizio soundbar entry covered": "V51-H6 lacked Coax/HDMI-In,",
+    "additional_info": "vizio sb4051-c0 5.1 sound bar (remote xrs551-c), inputs and power/vol/mute verified by nec capture on an actual sb4051-c0., this unit exposes all 8 discrete source inputs (the remote's input button, does not cycle a single code -- each input has its own nec command), which, sb3651_e6 lacked aux 2 (aux_va, 0xb2). audio/effect codes below are the, shared vizio soundbar nec set, identical across the sb3651_e6 and v51-h6, entries already in this database."
   },
   {
     "filename": "Vizio_SB3651_E6.ir",
@@ -18782,6 +19398,15 @@
     "additional_info": "ultimea poseidon m20 u2203 2.1ch sound bar remote"
   },
   {
+    "filename": "Ultimea_Poseidon_M60.ir",
+    "device_type": "SoundBars",
+    "brand": "Ultimea",
+    "model": "Poseidon_M60",
+    "series": "Ultimea_Poseidon_M60.ir",
+    "path": "SoundBars/Ultimea/Ultimea_Poseidon_M60.ir",
+    "additional_info": "ultimea poseidon m60 (u3721/u3722) soundbar"
+  },
+  {
     "filename": "Bomaker_Odine_Soundbar..ir",
     "device_type": "SoundBars",
     "brand": "Bomaker",
@@ -18789,6 +19414,16 @@
     "series": "Bomaker_Odine_Soundbar..ir",
     "path": "SoundBars/Bomaker/Bomaker_Odine_Soundbar..ir",
     "additional_info": "bomaker odine soundbar, unknown exact version"
+  },
+  {
+    "filename": "Kmouk_KM-HSB001.ir",
+    "device_type": "SoundBars",
+    "brand": "Kmouk",
+    "model": "KM-HSB001",
+    "series": "Kmouk_KM-HSB001.ir",
+    "path": "SoundBars/Kmouk/Kmouk_KM-HSB001.ir",
+    "device model": "KM-HSB001",
+    "device type": "Soundbar"
   },
   {
     "filename": "Onn_sound_bar_and_subwoofer.ir",
@@ -18889,6 +19524,17 @@
     "polk audio soundbar magnifi mini. remote": "POLK-RE9641"
   },
   {
+    "filename": "Polk_Signa_S4_RE6214_1.ir",
+    "device_type": "SoundBars",
+    "brand": "Polk",
+    "model": "Signa_S4_RE6214_1",
+    "series": "Polk_Signa_S4_RE6214_1.ir",
+    "path": "SoundBars/PolkAudio/Polk_Signa_S4_RE6214_1.ir",
+    "polk audio signa s4 soundbar. remote": "POLK-RE6214-1.",
+    "receiver quirk": "the Signa S4 only responds to NEC frames that are followed by",
+    "additional_info": "codes captured from the re6214-1 remote and verified on the signa s4 itself., other signa-family units shipping the re6214-1 remote likely share most codes,, but source-select commands vary across remote generations — treat cross-model, use as unverified., captured 2026-05-04 by christopher johnson (anigeek) via esphome remote_receiver, on esp32_ir_tr_wifi_v1.1 board with vs838 receiver., all 15 buttons captured; protocol necext, address 0xc8 0x91 (matches the wider, polk family — same address used by the existing polk_re9641_1 magnifi mini entry)., mode and voice preset are coupled internally on the signa s4 (selecting a mode, tends to auto-shift the active voice preset)., proper nec repeat-dittos (9ms mark / 2.25ms space / 560us mark at ~108ms period)., flipper zero emits these natively, so it works; ir bridges that send full frames, only (e.g. esphome transmit_nec) get silently ignored — use transmit_raw with, ditto bursts."
+  },
+  {
     "filename": "Bose_Soundbar_300.ir",
     "device_type": "SoundBars",
     "brand": "Bose",
@@ -18952,6 +19598,16 @@
     "additional_info": "comhear yarra 3dx soundbar"
   },
   {
+    "filename": "Harman_Kardon_Enchant_800.ir",
+    "device_type": "SoundBars",
+    "brand": "Harman",
+    "model": "Kardon_Enchant_800",
+    "series": "Harman_Kardon_Enchant_800.ir",
+    "path": "SoundBars/Harman_Kardon/Harman_Kardon_Enchant_800.ir",
+    "protocol": "NECext. Power on address 7484; all other functions on 7080.",
+    "additional_info": "harman kardon enchant 800 soundbar, captured/verified on real hardware. very likely also covers the enchant 1300, (same remote family). the enchant shares the jbl boost/5.1 soundbar ir map."
+  },
+  {
     "filename": "Sennheiser_Ambeo_Soundbar.ir",
     "device_type": "SoundBars",
     "brand": "Sennheiser",
@@ -19004,6 +19660,15 @@
     "series": "Philips_HTL2163_Soundbar.ir",
     "path": "SoundBars/Philips/Philips_HTL2163_Soundbar.ir",
     "additional_info": "philips soundbar htl2163b/12 (2015 - 2024)"
+  },
+  {
+    "filename": "Philips_CSS2133B.ir",
+    "device_type": "SoundBars",
+    "brand": "Philips",
+    "model": "CSS2133B",
+    "series": "Philips_CSS2133B.ir",
+    "path": "SoundBars/Philips/Philips_CSS2133B.ir",
+    "additional_info": "philips css2133b/f7 soundbar (p&f usa, manufactured 2015), rc6 mode 0, 36 khz. note the address split:, 0x15 = power + wired inputs (aux, coax/opt, music ilink), 0x10 = bluetooth, surround, mute, volume, bass, treble, remotes for the 0x10-only philips bars (e.g. htl2163) control volume, but cannot switch the wired inputs on this model., all 13 keys verified on hardware with a flipper zero."
   },
   {
     "filename": "Philips_TAB5105_79.ir",
@@ -19065,6 +19730,16 @@
     "model": "THBY370A",
     "series": "JVC_THBY370A.ir",
     "path": "SoundBars/JVC/JVC_THBY370A.ir"
+  },
+  {
+    "filename": "JVC_RM-STHD227.ir",
+    "device_type": "SoundBars",
+    "brand": "JVC",
+    "model": "RM-STHD227",
+    "series": "JVC_RM-STHD227.ir",
+    "path": "SoundBars/JVC/JVC_RM-STHD227.ir",
+    "remote": "JVC RM-STHD227",
+    "device": "TH-D227B Soundbar"
   },
   {
     "filename": "Denon_DHT_S216.ir",
@@ -19385,6 +20060,16 @@
     "additional_info": "20q challenge pov game display, https://service.mattel.com/us/productdetail.aspx?prodno=i5038&siteid=27"
   },
   {
+    "filename": "Heng_Long_Attack_raw.ir",
+    "device_type": "Toys",
+    "brand": "Heng",
+    "model": "Long_Attack_raw",
+    "series": "Heng_Long_Attack_raw.ir",
+    "path": "Toys/Heng_Long/Heng_Long_Attack_raw.ir",
+    "repeating pulse train": "3ms, 3ms, 6ms, 8ms",
+    "additional_info": "heng long tank attack toy"
+  },
+  {
     "filename": "Winyea_Cyberpunk_WinyeaTag_LaserTag.ir",
     "device_type": "Toys",
     "brand": "Winyea",
@@ -19392,6 +20077,15 @@
     "series": "Winyea_Cyberpunk_WinyeaTag_LaserTag.ir",
     "path": "Toys/Winyea/Winyea_Cyberpunk_WinyeaTag_LaserTag.ir",
     "additional_info": "winyea tag, cyberpunk tag, laser tag  (w7008tl), blue, red, green and white teams were scanned from winyea gun using a flipper zero., 1 point = single shot gun mode, 2 points = laser gun & machine gun, 3 points = plasma gun, team 7 was created with a python script from https://github.com/jamisonderek/flipper-zero-tutorials/wiki/infrared, team 7 has weapons from 0 points to 15 points & can attack blue, red, green & white teams!, transmitted signals using flipper zero and confirmed received with a winyea target."
+  },
+  {
+    "filename": "Disney_wand.ir",
+    "device_type": "Toys",
+    "brand": "Disney",
+    "model": "wand",
+    "series": "Disney_wand.ir",
+    "path": "Toys/Disney_Wand/Disney_wand.ir",
+    "additional_info": "disney wand"
   },
   {
     "filename": "Wall-E_Robot.ir",
@@ -19465,6 +20159,15 @@
     "series": "Toys_R_Us_Musical_Train.ir",
     "path": "Toys/Toys_R_Us/Toys_R_Us_Musical_Train.ir",
     "additional_info": "toys r us (babies r us) r/c musical train, winfun r/c light 'n sounds - train https://www.winfun.com/theme_toy/product/26/"
+  },
+  {
+    "filename": "Roboquad.ir",
+    "device_type": "Toys",
+    "brand": "Roboquad",
+    "model": "",
+    "series": "Roboquad",
+    "path": "Toys/WowWee-RoboSapien/Roboquad/Roboquad.ir",
+    "additional_info": "roboquad toy"
   },
   {
     "filename": "FISHERPRICE_CDN41.ir",
@@ -19700,6 +20403,15 @@
     "series": "Apple_Remote_Gen2.ir",
     "path": "Computers/Apple/Apple_Remote_Gen2.ir",
     "additional_info": "apple remote gen2"
+  },
+  {
+    "filename": "Apple_Remote_Gen1.ir",
+    "device_type": "Computers",
+    "brand": "Apple",
+    "model": "Remote_Gen1",
+    "series": "Apple_Remote_Gen1.ir",
+    "path": "Computers/Apple/Apple_Remote_Gen1.ir",
+    "additional_info": "apple remote gen 1 a1156"
   },
   {
     "filename": "SkyQ_SamsungTV.ir",
@@ -20108,6 +20820,16 @@
     "additional_info": "silvercrest skd 2300 d4  heater"
   },
   {
+    "filename": "Infrd_heat_HB-150RT.ir",
+    "device_type": "Heaters",
+    "brand": "Infrd",
+    "model": "heat_HB-150RT",
+    "series": "Infrd_heat_HB-150RT.ir",
+    "path": "Heaters/Akires/Infrd_heat_HB-150RT.ir",
+    "hex": "D88 (1101 1000 1000)",
+    "additional_info": "akires hb-150rt infrared heater"
+  },
+  {
     "filename": "Klarstein_Kamin.ir",
     "device_type": "Heaters",
     "brand": "Klarstein",
@@ -20115,6 +20837,15 @@
     "series": "Klarstein_Kamin.ir",
     "path": "Heaters/Klarstein/Klarstein_Kamin.ir",
     "additional_info": "klarstein kamin heater"
+  },
+  {
+    "filename": "Tansun_Bahama_Ultra_TANBAHU2WG.ir",
+    "device_type": "Heaters",
+    "brand": "Tansun",
+    "model": "Bahama_Ultra_TANBAHU2WG",
+    "series": "Tansun_Bahama_Ultra_TANBAHU2WG.ir",
+    "path": "Heaters/Tansun/Tansun_Bahama_Ultra_TANBAHU2WG.ir",
+    "additional_info": "tansun bahama ultra 2.0 kw infrared heater, white (retail code tanbahu2wg), verified with a broadlink rm4 mini against the real heater., nec address 0x22, carrier 38 khz."
   },
   {
     "filename": "Rolsen_RTH-2778RT.ir",
@@ -20188,6 +20919,22 @@
     "series": "Lasko_CT22445.ir",
     "path": "Heaters/Lasko/Lasko_CT22445.ir",
     "additional_info": "lasko ct22445 22 inch 1500w ceramic tower space heater"
+  },
+  {
+    "filename": "Lasko_Heater_755320.ir",
+    "device_type": "Heaters",
+    "brand": "Lasko",
+    "model": "Heater_755320",
+    "series": "Lasko_Heater_755320.ir",
+    "path": "Heaters/Lasko/Lasko_Heater_755320.ir",
+    "address": "3 [011]",
+    "command": "64 [0100000]",
+    "data_1": "1199 422 1202 422 435 1222 1202 424 1202 431 435 1231 433 1228 1200 431 435 1230 434 1230 434 1230 434 7633",
+    "data_2": "1201 450 1174 422 435 1221 1203 424 1202 431 435 1229 435 1228 1200 431 435 1230 434 1230 434 1230 434 7612",
+    "data_3": "1201 423 1201 422 435 1222 1202 423 1203 431 435 1229 435 1228 1200 431 435 1228 436 1231 433 1257 406",
+    "data_4": "1201 423 1201 422 435 1221 1203 424 1202 430 436 1255 1174 430 436 1230 434 1229 435 1228 436 1229 435 7612",
+    "data_5": "1201 421 1203 422 435 1221 1203 424 1202 430 436 1228 1201 430 436 1230 434 1230 434 1229 435 1229 435",
+    "additional_info": "lasko remote control ceramic heater with digital display, model 755320, https://laskoproducts.zendesk.com/hc/en-us/articles/19417783563533-model-755320-remote-control-ceramic-heater-with-digital-display, raw captures, raw captures, raw captures, raw captures, raw captures, raw captures"
   },
   {
     "filename": "Lasko_6462_Space_Heater.ir",
@@ -20524,6 +21271,15 @@
     "additional_info": "remote rc-0011"
   },
   {
+    "filename": "BenQ_PuckG3_ch1.ir",
+    "device_type": "Monitors",
+    "brand": "BenQ",
+    "model": "PuckG3_ch1",
+    "series": "BenQ_PuckG3_ch1.ir",
+    "path": "Monitors/BenQ/BenQ_PuckG3_ch1.ir",
+    "additional_info": "benq hotkey puck g3 monitor"
+  },
+  {
     "filename": "Monoprice_43305.ir",
     "device_type": "Monitors",
     "brand": "Monoprice",
@@ -20617,6 +21373,16 @@
     "additional_info": "toyota verso rear entertainment system ves kit, also previa/landcruiser"
   },
   {
+    "filename": "Toyota_Highlander_RearEntertainmentSystem.ir",
+    "device_type": "Car_Multimedia",
+    "brand": "Toyota",
+    "model": "Highlander_RearEntertainmentSystem",
+    "series": "Toyota",
+    "path": "Car_Multimedia/DVD_Players/Toyota/Toyota_Highlander_RearEntertainmentSystem.ir",
+    "source": "https://www.toyotanation.com/threads/rear-entertainment-system-remote-codes-cloning.1640162",
+    "additional_info": "toyota highlander 2015 rear entertainment system"
+  },
+  {
     "filename": "Toyota_Sienna_2010_Rear_Seat_Entertainment.ir",
     "device_type": "Car_Multimedia",
     "brand": "Toyota",
@@ -20708,6 +21474,15 @@
     "series": "Toyota",
     "path": "Car_Multimedia/Nav_Unit/Toyota/TOYOTA_AVALON_XLS_2003-2004.ir",
     "additional_info": "toyota avalon xls navigation unit (2003-2004)"
+  },
+  {
+    "filename": "Planar_EP5814K_raw.ir",
+    "device_type": "TVs",
+    "brand": "Planar",
+    "model": "EP5814K_raw",
+    "series": "Planar_EP5814K_raw.ir",
+    "path": "TVs/Planar/Planar_EP5814K_raw.ir",
+    "additional_info": "planar tv ep5814k"
   },
   {
     "filename": "Platinum_PT2020LED.ir",
@@ -20950,6 +21725,15 @@
     "additional_info": "remote se r0305 for lcd hdtv model 32cv100u"
   },
   {
+    "filename": "Toshiba_CT_847.ir",
+    "device_type": "TVs",
+    "brand": "Toshiba",
+    "model": "CT_847",
+    "series": "Toshiba_CT_847.ir",
+    "path": "TVs/Toshiba/Toshiba_CT_847.ir",
+    "additional_info": "toshiba ct487 tv"
+  },
+  {
     "filename": "Toshiba CT 8560.ir",
     "device_type": "TVs",
     "brand": "Toshiba CT 8560",
@@ -21094,6 +21878,15 @@
     "series": "LG_TV_AKB75375604.ir",
     "path": "TVs/LG/LG_TV_AKB75375604.ir",
     "additional_info": "lg tv akb75375604"
+  },
+  {
+    "filename": "LG_AKB76040302.ir",
+    "device_type": "TVs",
+    "brand": "LG",
+    "model": "AKB76040302",
+    "series": "LG_AKB76040302.ir",
+    "path": "TVs/LG/LG_AKB76040302.ir",
+    "additional_info": "lg-akb76040302 remote, canadian (english) market, included with lg webos tv uq7590pub, captured with lilygo cc1101"
   },
   {
     "filename": "LG_TV_42LF5800.ir",
@@ -21324,6 +22117,16 @@
     "additional_info": "medion tv"
   },
   {
+    "filename": "Emerson_TC0910R.ir",
+    "device_type": "TVs",
+    "brand": "Emerson",
+    "model": "TC0910R",
+    "series": "Emerson_TC0910R.ir",
+    "path": "TVs/Emerson/Emerson_TC0910R.ir",
+    "remote model": "TC0910R / 790-390203-01",
+    "additional_info": "emerson tc0910r tv, https://crtdatabase.com/crts/emerson/emerson-tc0910r, raw data normalized to jvc signal and then retested using flipper zero on tc0910r"
+  },
+  {
     "filename": "Emerson_32FNT004.ir",
     "device_type": "TVs",
     "brand": "Emerson",
@@ -21541,6 +22344,18 @@
     "series": "Matsui_1435b.ir",
     "path": "TVs/Matsui/Matsui_1435b.ir",
     "tv": "Matsui 1435B"
+  },
+  {
+    "filename": "FPD_CG40-P3.ir",
+    "device_type": "TVs",
+    "brand": "FPD",
+    "model": "CG40-P3",
+    "series": "FPD_CG40-P3.ir",
+    "path": "TVs/FPD/FPD_CG40-P3.ir",
+    "manufacturer": "FPD",
+    "displayname": "FPD CG40-P3",
+    "device class": "TV",
+    "remotename": "FPD RC-36"
   },
   {
     "filename": "Panasonic_N2QAYB000926.ir",
@@ -21896,6 +22711,25 @@
     "series": "lodgenet_lrc3220.ir",
     "path": "TVs/LodgeNet/lodgenet_lrc3220.ir",
     "additional_info": "standard remote for hotel rooms, lodgenet lrc3220"
+  },
+  {
+    "filename": "Montgomery_Ward_JSA12232.ir",
+    "device_type": "TVs",
+    "brand": "Montgomery",
+    "model": "Ward_JSA12232",
+    "series": "Montgomery_Ward_JSA12232.ir",
+    "path": "TVs/MontgomeryWard/Montgomery_Ward_JSA12232.ir",
+    "remote": "6142-02902",
+    "additional_info": "montgomery ward jsa12232, menu + volup/voldown to change tint, brightness, etc., display to toggle on-screen channel number, not sure how to set the time or use progdaily/progonce"
+  },
+  {
+    "filename": "DISNEY_C1310ATV.ir",
+    "device_type": "TVs",
+    "brand": "DISNEY",
+    "model": "C1310ATV",
+    "series": "DISNEY_C1310ATV.ir",
+    "path": "TVs/Disney/DISNEY_C1310ATV.ir",
+    "additional_info": "disney tv (tinkerbell, cars, lightning mcqueen, hannah montana) f1310atv/c1310atv"
   },
   {
     "filename": "Sanyo UR77EC2703-3.ir",
@@ -23216,6 +24050,16 @@
     "remote": "Sony FPD RMT-TB400U"
   },
   {
+    "filename": "Sony_Bravia_K-65XR70M2.ir",
+    "device_type": "TVs",
+    "brand": "Sony",
+    "model": "Bravia_K-65XR70M2",
+    "series": "Sony_Bravia_K-65XR70M2.ir",
+    "path": "TVs/Sony/Sony_Bravia_K-65XR70M2.ir",
+    "tv": "Sony K-65XR70M2",
+    "remote": "Sony RMF-TX840U"
+  },
+  {
     "filename": "Sony_Bravia_KDL-46W905A.ir",
     "device_type": "TVs",
     "brand": "Sony",
@@ -23795,6 +24639,15 @@
     "additional_info": "sony bdp-s370 blu-ray, sony bdp-s301 blu-ray"
   },
   {
+    "filename": "Kodak_EX811.ir",
+    "device_type": "Picture_Frames",
+    "brand": "Kodak",
+    "model": "EX811",
+    "series": "Kodak_EX811.ir",
+    "path": "Picture_Frames/Kodak/Kodak_EX811.ir",
+    "additional_info": "kodak easyshare ex811 digital picture frame, original remote, p/n 3f9766, captured from the original remote and checked on the frame., home and music were confirmed on the frame with generated nec frames:, the home capture was truncated, music (opens the music source list) was found by sweeping commands."
+  },
+  {
     "filename": "Micca_N10.ir",
     "device_type": "Picture_Frames",
     "brand": "Micca",
@@ -24273,6 +25126,15 @@
     "additional_info": "pyle amp prea90wbt"
   },
   {
+    "filename": "iArkPower-5-Port-HDMI-Audio-Extractor-HDSW0032M1.ir",
+    "device_type": "Miscellaneous",
+    "brand": "iArkPower-5-Port-HDMI-Audio-Extractor-HDSW0032M1",
+    "model": "",
+    "series": "iArkPower-5-Port-HDMI-Audio-Extractor-HDSW0032M1.ir",
+    "path": "Miscellaneous/iArkPower/iArkPower-5-Port-HDMI-Audio-Extractor-HDSW0032M1.ir",
+    "additional_info": "iarkpower 5 port hdmi audio extractor hdsw0032m1"
+  },
+  {
     "filename": "NSM_JUKEBOX_RJB1.ir",
     "device_type": "Miscellaneous",
     "brand": "NSM",
@@ -24399,6 +25261,15 @@
     "series": "Acorn_Stairlift.ir",
     "path": "Miscellaneous/Acorn/Acorn_Stairlift.ir",
     "additional_info": "acorn stairlift (https://www.acornstairlifts.com/)"
+  },
+  {
+    "filename": "eSynic-Optical-Audio-Switcher-SW3.ir",
+    "device_type": "Miscellaneous",
+    "brand": "eSynic-Optical-Audio-Switcher-SW3",
+    "model": "",
+    "series": "eSynic-Optical-Audio-Switcher-SW3.ir",
+    "path": "Miscellaneous/eSynic/eSynic-Optical-Audio-Switcher-SW3.ir",
+    "additional_info": "esynic optical audio switcher sw3 (esy325)"
   },
   {
     "filename": "Moon_in_my_Room.ir",
@@ -24698,6 +25569,16 @@
     "series": "Sharp_signage.ir",
     "path": "Digital_Signs/Sharp/Sharp_signage.ir",
     "additional_info": "sharp digital signage"
+  },
+  {
+    "filename": "A-28_Digital_Signage.ir",
+    "device_type": "Digital_Signs",
+    "brand": "A-28",
+    "model": "Digital_Signage",
+    "series": "A-28_Digital_Signage.ir",
+    "path": "Digital_Signs/Unknown/A-28_Digital_Signage.ir",
+    "protocol": "NEC, Address: 00 00 00 00",
+    "additional_info": "digital signage, model a-28, notes:, - exit closes the menu entirely (no separate back button)"
   },
   {
     "filename": "Philips_Signage_YKF326-019.ir",
@@ -25310,6 +26191,15 @@
     "additional_info": "teufel concept e magnum power edition, teufel cem 500 rc, use \"ch_next\" to select channel and manipulate volume with \"vol_up\" or \"vol_dn\"., \"mute\" instantly mutes or unmutes all channels."
   },
   {
+    "filename": "Klipsch_RT-12D.ir",
+    "device_type": "Speakers",
+    "brand": "Klipsch",
+    "model": "RT-12D",
+    "series": "Klipsch_RT-12D.ir",
+    "path": "Speakers/Klipsch/Klipsch_RT-12D.ir",
+    "additional_info": "klipsch rw-12d subwoofer"
+  },
+  {
     "filename": "Klipsch_r15pm.ir",
     "device_type": "Speakers",
     "brand": "Klipsch",
@@ -25326,6 +26216,15 @@
     "series": "Klipsch_r41pm.ir",
     "path": "Speakers/Klipsch/Klipsch_r41pm.ir",
     "additional_info": "klipsch speakers r-41pm"
+  },
+  {
+    "filename": "Klipsch_RW-12D.ir",
+    "device_type": "Speakers",
+    "brand": "Klipsch",
+    "model": "RW-12D",
+    "series": "Klipsch_RW-12D.ir",
+    "path": "Speakers/Klipsch/Klipsch_RW-12D.ir",
+    "additional_info": "klipsch rt-12d subwoofer"
   },
   {
     "filename": "Toshiba_RM-V329.ir",
@@ -25374,6 +26273,18 @@
     "additional_info": "jbl cinema cb150"
   },
   {
+    "filename": "Clatronic_SLS570.ir",
+    "device_type": "Speakers",
+    "brand": "Clatronic",
+    "model": "SLS570",
+    "series": "Clatronic_SLS570.ir",
+    "path": "Speakers/Clatronic/Clatronic_SLS570.ir",
+    "inputs": "AUX, CD, 5.1CH. Front panel: POWER, INPUT, MUTE, VOL -/+",
+    "remote": "labelled \"SLS 570\" (STANDBY, MUTE, CEN/SUR/SUB +/-, INPUT SEL, DSP, LEFT/RIGHT +/-, master volume arrows)",
+    "protocol": "NEC, address 0x80 (0x80 0x7F). Captured from the original remote with a Tuya IR blaster and decoded.",
+    "additional_info": "clatronic (ctc) sls 570 - 5.1 ch home theater active subwoofer/amplifier (2003), not compatible with aeg sls-series codes (those use nec address 0x00 0xbf)."
+  },
+  {
     "filename": "Panasonic_SC-PMX92-94.ir",
     "device_type": "Speakers",
     "brand": "Panasonic",
@@ -25408,6 +26319,16 @@
     "series": "Bowers_and_Wilkins_Zeppelin_Air_(with_30-pin_connector).ir",
     "path": "Speakers/Bowers_and_Wilkins/Bowers_and_Wilkins_Zeppelin_Air_(with_30-pin_connector).ir",
     "additional_info": "bowers & wilkins zeppelin air (with 30-pin connector), https://support.bowerswilkins.com/app/products/detail/p/6373"
+  },
+  {
+    "filename": "Insignia_NS-HBTSS116.ir",
+    "device_type": "Speakers",
+    "brand": "Insignia",
+    "model": "NS-HBTSS116",
+    "series": "Insignia_NS-HBTSS116.ir",
+    "path": "Speakers/Insignia/Insignia_NS-HBTSS116.ir",
+    "hand-captured with a flipper zero": "Vol_up/Vol_dn/Mute came from the shared IR",
+    "additional_info": "insignia ns-hbtss116 rc, remote for insignia ns-hbtss116 powered bluetooth bookshelf speakers, (also fits ns-hbtss116rc, and reportedly some ns-sb models, which use, interchangeable oem replacement remotes -- untested)., address of an unrelated onn tv box remote; power/aux/bluetooth/rca/play_pause/prev/next, were brute-forced through command bytes 0x00-0xff at that same address."
   },
   {
     "filename": "Bose_SoundTouch.ir",
@@ -25590,6 +26511,15 @@
     "additional_info": "samsung mx-t50 sound tower"
   },
   {
+    "filename": "PRORECK_Party_15.ir",
+    "device_type": "Speakers",
+    "brand": "PRORECK",
+    "model": "Party_15",
+    "series": "PRORECK_Party_15.ir",
+    "path": "Speakers/PRORECK/PRORECK_Party_15.ir",
+    "additional_info": "proreck party 15 pa system, 15-inch 2000w active pa / bluetooth speaker (bluetooth/usb/sd/fm input)., captured 2026-05-04 by christopher johnson (anigeek) via esphome remote_receiver, on esp32_ir_tr_wifi_v1.1 board with vs838 receiver., all 21 buttons captured; protocol nec, single device address 0xff."
+  },
+  {
     "filename": "KEF_LSX_Speakers.ir",
     "device_type": "Speakers",
     "brand": "KEF",
@@ -25597,6 +26527,15 @@
     "series": "KEF_LSX_Speakers.ir",
     "path": "Speakers/KEF/KEF_LSX_Speakers.ir",
     "additional_info": "kef lsx speakers, https://assets.kef.com/pdf_doc/lsx/lsx-manual-en.pdf (sec 5.3)"
+  },
+  {
+    "filename": "Thonet_and_Vander_Vertrag_BT_Optical.ir",
+    "device_type": "Speakers",
+    "brand": "Thonet",
+    "model": "and_Vander_Vertrag_BT_Optical",
+    "series": "Thonet_and_Vander_Vertrag_BT_Optical.ir",
+    "path": "Speakers/Thonet_and_Vander/Thonet_and_Vander_Vertrag_BT_Optical.ir",
+    "additional_info": "t&v vertrag bt optical speakers"
   },
   {
     "filename": "Sony_Amp_STR-DE875.ir",
@@ -25634,6 +26573,15 @@
     "path": "Speakers/Microlab/Microlab_RC071.ir",
     "device": "Microlab SOLO series (4C\\5C\\6C\\7C)",
     "remote model": "RC071"
+  },
+  {
+    "filename": "Microlab_PRO1.ir",
+    "device_type": "Speakers",
+    "brand": "Microlab",
+    "model": "PRO1",
+    "series": "Microlab_PRO1.ir",
+    "path": "Speakers/Microlab/Microlab_PRO1.ir",
+    "additional_info": "microlab pro 1 - final verified remote (iredroid)"
   },
   {
     "filename": "IBIZA_PORT_15_UHF.ir",
@@ -25699,6 +26647,15 @@
     "additional_info": "edifier rc10d1 remote, shipped with r2730db"
   },
   {
+    "filename": "Edifier_RC10A6.ir",
+    "device_type": "Speakers",
+    "brand": "Edifier",
+    "model": "RC10A6",
+    "series": "Edifier_RC10A6.ir",
+    "path": "Speakers/Edifier/Edifier_RC10A6.ir",
+    "additional_info": "edifier rc10a6 (used with edifier xm6pf speaker)"
+  },
+  {
     "filename": "Edifier_S360DB.ir",
     "device_type": "Speakers",
     "brand": "Edifier",
@@ -25706,6 +26663,16 @@
     "series": "Edifier_S360DB.ir",
     "path": "Speakers/Edifier/Edifier_S360DB.ir",
     "additional_info": "edifier s360db speaker"
+  },
+  {
+    "filename": "Edifier_R1580MB.ir",
+    "device_type": "Speakers",
+    "brand": "Edifier",
+    "model": "R1580MB",
+    "series": "Edifier_R1580MB.ir",
+    "path": "Speakers/Edifier/Edifier_R1580MB.ir",
+    "device": "Edifier R1580MB Speaker",
+    "remote control": "Edifier RC10F"
   },
   {
     "filename": "Edifier_R1855DB.ir",
