@@ -539,6 +539,10 @@ document.addEventListener('DOMContentLoaded', () => {
             "TheWiredHatters": [
                 { name: "Banshee C5", chip: "ESP32-C5", firmware: "Banshee_C5.zip", flashSize: "8MB" },
                 { name: "Banshee S3", chip: "ESP32-S3", firmware: "Banshee_S3.zip" },
+                { name: "Banshee Lite C5", chip: "ESP32-C5", firmware: "Banshee_Lite_C5.zip", flashSize: "8MB" },
+                { name: "Banshee Lite S3", chip: "ESP32-S3", firmware: "Banshee_Lite_S3.zip", flashSize: "8MB" },
+                { name: "GhostCam", chip: "ESP32-S3", firmware: "GhostCam.zip", flashSize: "8MB" },
+                { name: "Sputnik_SCR", chip: "ESP32-C5", firmware: "Sputnik_SCR.zip", flashSize: "8MB" },
                 { name: "FlipperHub Rocket", chip: "ESP32", firmware: "esp32-generic.zip", image: "images/flasher/flipperhub-rocket.webp" },
                 { name: "Marauder V4 / FlipperHub", chip: "ESP32", firmware: "MarauderV4_FlipperHub.zip" }
             ],
@@ -602,7 +606,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 { name: "Heltec V3", chip: "ESP32-S3", firmware: "HeltecV3.zip" }
             ],
             "Waveshare": [
-                { name: "Waveshare 7\" LCD", chip: "ESP32-S3", firmware: "Waveshare_LCD.zip" }
+                { name: "Waveshare 7\" LCD", chip: "ESP32-S3", firmware: "Waveshare_LCD.zip" },
+                { name: "Waveshare C5 3.5", chip: "ESP32-C5", firmware: "Waveshare_C5_35.zip", flashSize: "8MB" }
             ],
             "JCMK": [
                 { name: "DevBoard Pro", chip: "ESP32", firmware: "JCMK_DevBoardPro.zip" },
@@ -626,7 +631,9 @@ document.addEventListener('DOMContentLoaded', () => {
                 { name: "Lolin S3 Pro", chip: "ESP32-S3", firmware: "Lolin_S3_Pro.zip" },
                 { name: "Feberis Pro", chip: "ESP32", firmware: "FeberisPro.zip" },
                 { name: "ACE C5", chip: "ESP32-C5", firmware: "ACE_C5.zip" },
-                { name: "ACE S3", chip: "ESP32-S3", firmware: "ACE_S3.zip" }
+                { name: "ACE S3", chip: "ESP32-S3", firmware: "ACE_S3.zip" },
+                { name: "Hosyond E32R35T", chip: "ESP32", firmware: "Hosyond_E32R35T.zip" },
+                { name: "Freenove FNK0104B", chip: "ESP32-S3", firmware: "Freenove_FNK0104B.zip", flashSize: "16MB" }
             ]
         };
 
@@ -645,6 +652,8 @@ document.addEventListener('DOMContentLoaded', () => {
             "CrowPanel_Advance_24.zip": "images/flasher/crowpanel-advance-2-4.webp",
             "Banshee_C5.zip": "images/flasher/banshee.webp",
             "Banshee_S3.zip": "images/flasher/banshee.webp",
+            "Banshee_Lite_C5.zip": "images/flasher/banshee.webp",
+            "Banshee_Lite_S3.zip": "images/flasher/banshee.webp",
             "ghostboard.zip": "images/flasher/ghostboard.webp",
             "RabbitLabs_Minion.zip": "images/flasher/rabbitlabs-minion.webp",
             "Poltergeist.zip": "images/flasher/poltergeist.webp",
@@ -851,6 +860,8 @@ document.addEventListener('DOMContentLoaded', () => {
             "Poltergeist.zip": "Rabbit-Labs Poltergeist",
             "Banshee_C5.zip": "The Wired Hatter's Banshee C5",
             "Banshee_S3.zip": "The Wired Hatter's Banshee S3",
+            "Banshee_Lite_C5.zip": "The Wired Hatter's Banshee Lite C5",
+            "Banshee_Lite_S3.zip": "The Wired Hatter's Banshee Lite S3",
             "GhostLink_P1_Core.zip": "GhostLink P1 Core",
             "GhostLink_P1_Peer.zip": "GhostLink P1 Peer",
             "XIAO_S3_Sense.zip": "Seeed XIAO S3 Sense",
@@ -860,6 +871,11 @@ document.addEventListener('DOMContentLoaded', () => {
             "FeberisPro.zip": "Feberis Pro",
             "MarauderV8.zip": "Marauder V8",
             "MarauderPancake.zip": "Marauder Pancake"
+            ,"Hosyond_E32R35T.zip": "Hosyond E32R35T",
+            "Freenove_FNK0104B.zip": "Freenove FNK0104B",
+            "Sputnik_SCR.zip": "Sputnik_SCR",
+            "GhostCam.zip": "GhostCam",
+            "Waveshare_C5_35.zip": "Waveshare C5 3.5"
             ,"CrowPanel_Advanced_P4_5inch.zip": "Elecrow CrowPanel Advanced P4 5-inch",
             "CrowPanel_5.79_Epaper.zip": "Elecrow CrowPanel 5.79-inch E-paper",
             "CrowPanel_4.2_Epaper.zip": "Elecrow CrowPanel 4.2-inch E-paper",
@@ -886,7 +902,7 @@ document.addEventListener('DOMContentLoaded', () => {
         // Brand to firmware build mapping for filtering
         const brandToFirmware = {
             "GhostLinkP1": ["GhostLink_P1_Core.zip", "GhostLink_P1_Peer.zip"],
-            "TheWiredHatters": ["esp32-generic.zip", "MarauderV4_FlipperHub.zip", "Banshee_C5.zip", "Banshee_S3.zip"],
+            "TheWiredHatters": ["esp32-generic.zip", "MarauderV4_FlipperHub.zip", "Banshee_C5.zip", "Banshee_S3.zip", "Banshee_Lite_C5.zip", "Banshee_Lite_S3.zip", "GhostCam.zip", "Sputnik_SCR.zip"],
             "RabbitLabs": ["ghostboard.zip", "RabbitLabs_Minion.zip", "Poltergeist.zip", "CYD2USB2.4Inch.zip"],
             "Generic": ["esp32-generic.zip", "esp32s2-generic.zip", "esp32s3-generic.zip", "esp32c3-generic.zip", "esp32c6-generic.zip", "esp32c5-generic.zip", "esp32c5-generic-v01.zip"],
             "M5Stack": ["ESP32-S3-Cardputer.zip", "CardputerADV.zip", "M5Stack_CoreS3-SE.zip", "M5Stack_AtomS3R.zip"],
@@ -894,11 +910,11 @@ document.addEventListener('DOMContentLoaded', () => {
             "LilyGo": ["LilyGo-T-Deck.zip", "LilyGo-TEmbedC1101.zip", "LilyGo-TDongleS3.zip", "LilyGo-TDongleC5.zip", "LilyGo-S3TWatch-2020.zip", "LilyGo-TDisplayS3-Touch.zip"],
             "Awok": ["AwokMini.zip", "MarauderV4_FlipperHub.zip", "MarauderV6_AwokDual.zip", "esp32v5_awok.zip"],
             "Heltec": ["HeltecV3.zip"],
-            "Waveshare": ["Waveshare_LCD.zip"],
+            "Waveshare": ["Waveshare_LCD.zip", "Waveshare_C5_35.zip"],
             "JCMK": ["JCMK_DevBoardPro.zip", "Flipper_JCMK_GPS.zip", "MarauderV4_FlipperHub.zip", "MarauderV6_AwokDual.zip", "MarauderV8.zip", "MarauderPancake.zip"],
             "Seeed": ["XIAO_S3_Sense.zip", "XIAO_C5.zip", "XIAO_S3.zip", "XIAO_S3_WIO_SX1262.zip"],
             "Displays": ["Crowtech_LCD.zip", "Sunton_LCD.zip", "JC3248W535EN_LCD.zip"],
-            "Additional": ["Lolin_S3_Pro.zip", "FeberisPro.zip", "ACE_C5.zip", "ACE_S3.zip"]
+            "Additional": ["Lolin_S3_Pro.zip", "FeberisPro.zip", "ACE_C5.zip", "ACE_S3.zip", "Hosyond_E32R35T.zip", "Freenove_FNK0104B.zip"]
             ,"Elecrow": ["CrowPanel_1.28inch_Rotary.zip", "CrowPanel_5.79_Epaper.zip", "CrowPanel_4.2_Epaper.zip", "CrowPanel_Advanced_P4_5inch.zip", "CrowPanel_Advanced_P4_7_9_10.1inch.zip", "CrowPanel_Advanced_P4_7_9_10.1inch_v1.1.zip", "CrowPanel_Advance_7inch.zip", "CrowPanel_Advance_5.zip", "CrowPanel_Advance_43.zip", "CrowPanel_Advance_35.zip", "CrowPanel_Advance_28.zip", "CrowPanel_Advance_24.zip"]
         };
 
@@ -959,6 +975,10 @@ document.addEventListener('DOMContentLoaded', () => {
             "poltergeist": "Poltergeist.zip",
             "somethingsomething": "Banshee_C5.zip",
             "somethingsomething2": "Banshee_S3.zip",
+            "banshee-lc5": "Banshee_Lite_C5.zip",
+            "banshee-ls3": "Banshee_Lite_S3.zip",
+            "configs/sdkconfig.banshee-lc5": "Banshee_Lite_C5.zip",
+            "configs/sdkconfig.banshee-ls3": "Banshee_Lite_S3.zip",
             "sunton7inch": "Sunton_LCD.zip",
             "tdeck": "LilyGo-T-Deck.zip",
             "waveshare7inch": "Waveshare_LCD.zip",
@@ -970,7 +990,17 @@ document.addEventListener('DOMContentLoaded', () => {
             "marauderv8": "MarauderV8.zip",
             "marauder v8": "MarauderV8.zip",
             "pancake": "MarauderPancake.zip",
-            "marauder pancake": "MarauderPancake.zip"
+            "marauder pancake": "MarauderPancake.zip",
+            "hosyond e32r35t": "Hosyond_E32R35T.zip",
+            "hosyond_e32r35t": "Hosyond_E32R35T.zip",
+            "freenove_fnk0104b": "Freenove_FNK0104B.zip",
+            "freenove fnk0104b": "Freenove_FNK0104B.zip",
+            "sputnik_scr": "Sputnik_SCR.zip",
+            "sputnik scr": "Sputnik_SCR.zip",
+            "ghostcam": "GhostCam.zip",
+            "waveshare c5 3.5": "Waveshare_C5_35.zip",
+            "wavesharec5_35": "Waveshare_C5_35.zip",
+            "waveshare_c5_35": "Waveshare_C5_35.zip"
             ,"crowpanel 1.28-inch rotary": "CrowPanel_1.28inch_Rotary.zip",
             "crowpanel 1.28 rotary": "CrowPanel_1.28inch_Rotary.zip",
             "crowpanel_1p28_rotary": "CrowPanel_1.28inch_Rotary.zip",
@@ -1353,6 +1383,8 @@ document.addEventListener('DOMContentLoaded', () => {
             "Poltergeist.zip": "esp32c5",
             "Banshee_C5.zip": "esp32c5",
             "Banshee_S3.zip": "esp32s3",
+            "Banshee_Lite_C5.zip": "esp32c5",
+            "Banshee_Lite_S3.zip": "esp32s3",
             "GhostLink_P1_Core.zip": "esp32s3",
             "GhostLink_P1_Peer.zip": "esp32c3",
             "XIAO_S3_Sense.zip": "esp32s3",
@@ -1361,7 +1393,12 @@ document.addEventListener('DOMContentLoaded', () => {
             "XIAO_S3_WIO_SX1262.zip": "esp32s3",
             "FeberisPro.zip": "esp32",
             "MarauderV8.zip": "esp32c5",
-            "MarauderPancake.zip": "esp32c5"
+            "MarauderPancake.zip": "esp32c5",
+            "Hosyond_E32R35T.zip": "esp32",
+            "Freenove_FNK0104B.zip": "esp32s3",
+            "Sputnik_SCR.zip": "esp32c5",
+            "GhostCam.zip": "esp32s3",
+            "Waveshare_C5_35.zip": "esp32c5"
         };
 
         document.querySelectorAll('[data-connection-mode]').forEach(card => {
@@ -3092,11 +3129,15 @@ document.addEventListener('DOMContentLoaded', () => {
 
             const selectedOption = Array.from(ghostEspVariantSelect?.options || [])
                 .find(option => option.value === optionValue);
-            if (selectedOption?.dataset.assetName === 'Banshee_C5.zip' && flashSizeSelect) {
+            const selectedAssetName = selectedOption?.dataset.assetName;
+            const banshee8MBProfile = selectedAssetName === 'Banshee_C5.zip' ||
+                selectedAssetName === 'Banshee_Lite_C5.zip' ||
+                selectedAssetName === 'Banshee_Lite_S3.zip';
+            if (banshee8MBProfile && flashSizeSelect) {
                 flashSizeSelect.value = '8MB';
                 const step3FlashSize = getElementById('flashSize3');
                 if (step3FlashSize) step3FlashSize.value = '8MB';
-                espLoaderTerminal.writeLine('Banshee C5 profile selected: using 8MB flash size.');
+                espLoaderTerminal.writeLine(`${selectedAssetName.replace(/\.zip$/i, '')} profile selected: using 8MB flash size.`);
             }
 
             if (ghostEspVariantSelect) ghostEspVariantSelect.disabled = true;

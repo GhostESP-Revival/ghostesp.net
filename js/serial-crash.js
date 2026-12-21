@@ -47,6 +47,8 @@ const GHOST_ESP_NICE_NAMES = {
   "poltergeist.zip": "Rabbit-Labs Poltergeist",
   "banshee_c5.zip": "The Wired Hatter's Banshee C5",
   "banshee_s3.zip": "The Wired Hatter's Banshee S3",
+  "banshee_lite_c5.zip": "The Wired Hatter's Banshee Lite C5",
+  "banshee_lite_s3.zip": "The Wired Hatter's Banshee Lite S3",
 };
 
 class CrashDecoderTab {
